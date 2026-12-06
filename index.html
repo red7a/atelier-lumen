@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Atelier Lumen : guides et ressources numériques pour mieux utiliser l'IA et organiser ses projets.">
+<title>Atelier Lumen — Ressources numériques</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17263b;--muted:#667085;--gold:#bd9a61;--cream:#f7f6f2;--line:#e7e5df;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{background:#142238;color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff18}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand img{width:42px;height:42px}.brand strong{font-family:'Playfair Display',serif;font-size:20px;letter-spacing:2px}.brand small{display:block;color:#c9a96e;font-size:9px;letter-spacing:3px}
+nav{display:flex;gap:28px;font-size:13px;color:#e2e7ee}nav a:hover{color:#d7b77d}.menu{display:none}
+.hero{background:#142238;color:white;padding:92px 0 100px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #c9a96e44;border-radius:50%;right:-100px;top:-150px;box-shadow:0 0 0 45px #c9a96e0c,0 0 0 95px #c9a96e08}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#d4b77e;font-weight:700}.hero h1{font:500 clamp(42px,6vw,72px)/1.08 'Playfair Display',serif;max-width:700px;margin:20px 0}.hero p{max-width:540px;color:#d0d7e1;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:13px 20px;border-radius:3px;background:var(--gold);color:#142238;font-weight:700;font-size:13px;border:1px solid var(--gold)}.btn.outline{background:transparent;color:#fff;border-color:#ffffff55}.hero-note{margin-top:42px;color:#9eacbd;font-size:11px;letter-spacing:1px}
+.section{padding:76px 0}.section.white{background:#fff}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}.section h2{font:500 38px/1.15 'Playfair Display',serif;margin:8px 0}.section-head p{max-width:440px;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:white;border:1px solid var(--line);transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 14px 35px #17263b0d}.cover{height:220px;background:#17283f;color:#f8f6ef;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;position:relative;overflow:hidden}.cover:before{content:"";position:absolute;border:1px solid #c9a96e88;width:180px;height:180px;border-radius:50%}.cover .tiny{font-size:9px;letter-spacing:3px;color:#d2b37b;z-index:1}.cover strong{font:500 26px/1.15 'Playfair Display',serif;max-width:230px;margin:14px 0;z-index:1}.cover span{font-size:10px;color:#d5dce5;z-index:1}.product-info{padding:20px}.product-info h3{margin:0 0 7px;font-size:17px}.product-info p{margin:0 0 15px;color:var(--muted);font-size:13px;min-height:62px}.meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px}.price{font-weight:700}.download{font-size:12px;font-weight:700;color:#94713e}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.feature{border-top:1px solid var(--line);padding-top:20px}.feature b{font:500 21px 'Playfair Display',serif}.feature p{font-size:13px;color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-art{background:#17283f;min-height:300px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:40px}.about-art div{border:1px solid #c9a96e;padding:40px 30px}.about-art strong{font:500 35px 'Playfair Display',serif;letter-spacing:2px}.about p{color:var(--muted);font-size:14px}
+.faq{max-width:780px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:600;cursor:pointer}.faq details p{color:var(--muted);font-size:13px}
+footer{background:#142238;color:#e9edf3;padding:42px 0}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot small{color:#aab5c4}.notice{font-size:11px;color:#aab5c4;max-width:640px;margin-top:24px}
+@media(max-width:760px){nav{display:none}.menu{display:block;color:white}.grid,.features{grid-template-columns:1fr}.section-head{display:block}.about{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0}.cover{height:190px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><img src="assets/logo-mark.svg" alt=""><span><strong>ATELIER LUMEN</strong><small>RESSOURCES NUMÉRIQUES</small></span></a>
+<nav><a href="#boutique">La boutique</a><a href="#approche">Notre approche</a><a href="#faq">FAQ</a><a href="mailto:bonjour@atelierlumen.fr">Contact</a></nav><span class="menu">DIGITAL STUDIO</span>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Des ressources pensées pour avancer</div>
+<h1>Des idées claires.<br>Des outils utiles.</h1>
+<p>Découvrez une sélection de guides et de ressources numériques pour mieux utiliser l'intelligence artificielle, organiser vos idées et faire avancer vos projets.</p>
+<div class="actions"><a class="btn" href="#boutique">Découvrir les ressources</a><a class="btn outline" href="#approche">Découvrir Atelier Lumen</a></div>
+<div class="hero-note">GUIDES PRATIQUES &nbsp;·&nbsp; OUTILS NUMÉRIQUES &nbsp;·&nbsp; APPRENTISSAGE</div>
+</div></section>
+<section class="section white" id="boutique"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">La sélection</div><h2>La bibliothèque Lumen</h2></div><p>Des supports simples à utiliser, conçus pour transformer une idée en prochaine étape concrète.</p></div>
+<div class="grid">
+<article class="product"><div class="cover"><div class="tiny">ATELIER LUMEN · GUIDE 01</div><strong>Démarrer avec l'IA</strong><span>LES BASES, LES PROMPTS, LES BONS RÉFLEXES</span></div><div class="product-info"><h3>Guide : Démarrer avec l'IA</h3><p>Comprendre l'IA générative, formuler de meilleures demandes et vérifier les réponses.</p><div class="meta"><span class="price">Gratuit · lancement</span><a class="download" href="products/guide-demarrer-avec-ia.pdf" download>Télécharger ↗</a></div></div></article>
+<article class="product"><div class="cover"><div class="tiny">ATELIER LUMEN · PACK 02</div><strong>20 prompts IA</strong><span>ORGANISER · APPRENDRE · CRÉER</span></div><div class="product-info"><h3>Pack de 20 prompts IA</h3><p>Des modèles adaptables pour la productivité, l'apprentissage, la création et l'organisation.</p><div class="meta"><span class="price">Gratuit · lancement</span><a class="download" href="products/pack-20-prompts-ia.pdf" download>Télécharger ↗</a></div></div></article>
+<article class="product"><div class="cover"><div class="tiny">ATELIER LUMEN · PLANNER 03</div><strong>Mon planner de semaine</strong><span>CLARIFIER · PRIORISER · SUIVRE</span></div><div class="product-info"><h3>Planner de semaine</h3><p>Un support à imprimer ou annoter pour organiser ses priorités et faire le bilan.</p><div class="meta"><span class="price">Gratuit · lancement</span><a class="download" href="products/planner-semaine.pdf" download>Télécharger ↗</a></div></div></article>
+</div></div></section>
+<section class="section" id="approche"><div class="wrap">
+<div class="about"><div><div class="eyebrow">Notre philosophie</div><h2>Le numérique, avec plus de clarté.</h2><p>Atelier Lumen est un studio de ressources numériques qui rend les outils et les méthodes plus accessibles. Chaque ressource est pensée pour être lisible, pratique et facile à adapter à son quotidien.</p><p>Notre principe : privilégier l'utile, expliquer simplement et encourager un usage réfléchi de la technologie.</p></div><div class="about-art"><div><div class="eyebrow">ATELIER</div><strong>LUMEN</strong><p style="color:#d5dce5;font-size:11px;letter-spacing:2px">LE SAVOIR EN ACTION</p></div></div></div>
+</div></section>
+<section class="section white"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Nos engagements</div><h2>Simple, utile, transparent.</h2></div></div><div class="features">
+<div class="feature"><b>Clair avant tout</b><p>Des explications accessibles, sans jargon inutile.</p></div>
+<div class="feature"><b>Conçu pour agir</b><p>Des modèles et des étapes que chacun peut adapter.</p></div>
+<div class="feature"><b>Un regard responsable</b><p>Des rappels pour vérifier les informations et respecter la confidentialité.</p></div>
+</div></div></section>
+<section class="section" id="faq"><div class="wrap faq"><div class="eyebrow">Besoin d'aide ?</div><h2>Questions fréquentes</h2>
+<details><summary>Comment télécharger une ressource ?</summary><p>Cliquez sur « Télécharger » sous la ressource choisie. Le fichier PDF s'ouvrira ou sera enregistré sur votre appareil.</p></details>
+<details><summary>Ai-je besoin d'un logiciel spécial ?</summary><p>Non. Les fichiers PDF peuvent être ouverts avec la plupart des navigateurs et lecteurs PDF.</p></details>
+<details><summary>Puis-je partager les fichiers ?</summary><p>Les ressources sont prévues pour un usage personnel. Merci de ne pas les republier, les revendre ou les distribuer sans autorisation.</p></details>
+<details><summary>Comment contacter Atelier Lumen ?</summary><p>Écrivez-nous à bonjour@atelierlumen.fr. Cette adresse est un exemple à remplacer par une adresse réellement créée avant publication.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><div class="brand"><img src="assets/logo-mark.svg" alt=""><span><strong>ATELIER LUMEN</strong><small>RESSOURCES NUMÉRIQUES</small></span></div><small>Des idées claires. Des outils utiles.</small></div><div><a href="mailto:bonjour@atelierlumen.fr">Contact</a><br><small>Mentions légales et conditions à compléter avant toute vente.</small></div></div>
+<p class="notice">Version de démonstration : les ressources sont proposées gratuitement et aucun paiement n'est collecté sur ce site. Avant toute commercialisation, ajoutez des coordonnées réelles, les mentions légales, les CGV, les règles de rétractation applicables aux contenus numériques, la politique de confidentialité et un système de paiement conforme.</p></div></footer>
+</body></html>
